@@ -29,7 +29,7 @@
 
 ## 🧭 Qué hago y para quién
 
-Ayudo a **municipios, empresas e instituciones** a tomar mejores decisiones con **datos del territorio**: levantamientos con drones, catastro, análisis satelital, modelación hidrológica y software a medida. Soy **Ingeniero Geógrafo** y **Mayor del Ejército de Bolivia** (Arma de Caballería), con más de 19 años de servicio, y combino la disciplina de campo con **Python, R, Machine Learning, Big Data y Cloud**.
+Ayudo a **municipios, empresas e instituciones** a tomar mejores decisiones con **datos del territorio**: levantamientos con drones, catastro, análisis satelital, modelación hidrológica y software a medida. Soy **Ingeniero Geógrafo** y **Teniente Coronel del Ejército de Bolivia** (Arma de Caballería), con más de 19 años de servicio, y combino la disciplina de campo con **Python, R, Machine Learning, Big Data y Cloud**.
 
 Con mi empresa, **Soluciones Visionarias Yerzyd**, convierto datos geoespaciales en herramientas que se pueden usar: mapas, dashboards, plugins y sistemas.
 
@@ -82,7 +82,7 @@ Con mi empresa, **Soluciones Visionarias Yerzyd**, convierto datos geoespaciales
 <div align="center">
   <img src="./assets/timeline.svg" alt="Línea de tiempo 2006-2025" width="100%" />
   <br/>
-  <img src="./assets/areas.svg" alt="Proyectos que he liderado: cartoclasificación, catastro, zonificación, drones, delimitación de Unidades Territoriales y riego" width="100%" />
+  <img src="./assets/areas.svg" alt="Proyectos que he liderado: cartoclasificación, catastro, zonificación, drones, delimitación y riego" width="100%" />
 </div>
 
 <br/>
@@ -121,6 +121,11 @@ Con mi empresa, **Soluciones Visionarias Yerzyd**, convierto datos geoespaciales
 ## 🚀 Actividad en GitHub
 
 <div align="center">
+
+<!-- Estadísticas propias, se actualizan solas cada día (workflow stats.yml) -->
+<img src="./assets/github-stats.svg" alt="Estadísticas de GitHub en vivo" width="100%" />
+
+<br/>
 
 <!-- Cuadro de contribuciones con la paleta de tu terminal (lo genera el workflow .github/workflows/snake.yml) -->
 <img src="https://raw.githubusercontent.com/Yerzyd/Yerzyd/output/github-snake.svg" alt="Cuadro de contribuciones animado" width="100%" />
@@ -170,5 +175,22 @@ Cuéntame qué necesitas y te respondo con un diagnóstico y una propuesta técn
   <a href="https://www.tiktok.com/@yerzyd"><img src="https://img.shields.io/badge/TikTok-4C1D95?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
   <a href="https://www.hackerrank.com/profile/yerzyd"><img src="https://img.shields.io/badge/HackerRank-A78BFA?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" /></a>
 </div>
+
+<details>
+<summary><b>🇬🇧 English version</b></summary>
+
+<br/>
+
+**Yerzyd David Alcon Bustos** — Geographic Engineer, Lieutenant Colonel of the Bolivian Army and Full-Stack developer, based in Santa Cruz de la Sierra, Bolivia.
+
+I help **municipalities, companies and institutions** make better decisions with **territorial data**: drone surveys, cadastre, satellite analysis, hydrological modeling and custom software. I combine 19+ years of field discipline with **Python, R, Machine Learning, Big Data and Cloud**.
+
+**Services:** drone surveying and photogrammetry · cadastre and planimetry (GIS) · geospatial analysis with Python/R and ML · hydrology and irrigation design · custom software (QGIS plugins, apps, dashboards) · web design and sales funnels · project management and tenders · online training in geomatics.
+
+**How we work:** 1) you see my work → 2) we talk → 3) diagnosis and scope → 4) technical and economic proposal → 5) delivery and support.
+
+📩 [Request a quote](mailto:contacto@yerzyd.com?subject=Project%20quote) · [LinkedIn](https://www.linkedin.com/in/yerzyd-david-alcon-bustos-38a659303/) · [Upwork](https://www.upwork.com/freelancers/~0169529a9dd7f21cb5) · [yerzyd.com](https://yerzyd.com)
+
+</details>
 
 <img src="./assets/footer.svg" width="100%" alt="" />
